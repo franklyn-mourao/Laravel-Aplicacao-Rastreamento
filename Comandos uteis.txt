@@ -1,0 +1,3 @@
+iniciar servidor
+
+php artisan serve
